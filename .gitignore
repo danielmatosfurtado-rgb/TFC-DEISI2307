@@ -225,12 +225,21 @@ __marimo__/
 # Dados do piloto
 piloto/data/raw/*.csv
 piloto/data/raw/*.pdf
-piloto/data/processed/
-piloto/secrets/
+
+# Dados processados
+piloto/data/processed/*
+!piloto/data/processed/.gitkeep
+
+# Segredos
+piloto/secrets/*
+!piloto/secrets/.gitkeep
 
 # Resultados do piloto
-piloto/results/raw/
-piloto/results/processed/
+piloto/results/raw/*
+!piloto/results/raw/.gitkeep
+
+piloto/results/processed/*
+!piloto/results/processed/.gitkeep
 
 # Segredo de pseudonimização
 *.key
