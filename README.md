@@ -60,3 +60,9 @@ Análise dos resultados da execução final do teste piloto e integração dos m
 
 ### 05/12 — Método e planeamento
 Elaboração do plano de trabalho e análise crítica do progresso sobre o plano inicialmente previsto. Foram identificados os principais desvios e os ajustes efetuados ao planeamento.
+
+### 09/12 — Correções e ajustes ao relatório
+Atualização do Anexo E, inclusão da lista de acrónimos, identificação do Notion como ferramenta de gestão do projeto e correção de aspetos técnicos e de formatação do relatório.
+
+### 10/12 — Revisão da Avalia, do planeamento experimental, dos modelos de IA e das estratégias de integração e contingência
+Atualização da descrição da plataforma Avalia, reorganização das experiências E1 a E3, definição dos modelos candidatos e dos planos de contingência para os dados e recursos disponíveis, e clarificação da integração das melhorias propostas e da disponibilização do dashboard.
